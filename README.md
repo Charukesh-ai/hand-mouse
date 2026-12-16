@@ -26,4 +26,5 @@ SkyHand is a lightweight desktop and voice assistant written in Python (`skyhand
 
 1. **Clone the repository:**
    ```bash
-  
+   git clone [https://github.com/your-username/skyhand.git](https://github.com/your-username/skyhand.git)
+   cd skyhand
